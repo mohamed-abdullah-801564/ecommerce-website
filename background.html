@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+        width: 300px;
+        height: 300px;
+        border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+
+    </div>
+    <button onclick="changeColour('red')">Red</button>
+    <button onclick="changeColour('blue')">Blue</button>
+    <button onclick="changeColour('green')">Green</button>
+    <button onclick="changeColour('yellow')">Yellow</button>
+</body>
+<script>
+    function changeColour(val){
+     document.getElementById('box').style.backgroundColor = val;
+    }
+</script>
+</html>

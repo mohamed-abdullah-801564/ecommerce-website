@@ -1,0 +1,13 @@
+$(document).ready(function(){
+ $('#hi').click(function()
+{
+   $('.box').fadeToggle();
+});
+$('.box').mouseenter(function(){
+$(this).css({"background-color":"yellow"});
+})
+$('.box').mouseleave(function(){
+    $(this).css({"background-color":"pink"});
+    })
+}
+);

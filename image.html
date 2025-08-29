@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <h1 id="logo">facebook</h1>
+        <form id="ignup">
+            <div class="outerbox">
+                <div class="heading">
+                    <h3>Create a new account</h3>
+                    <p>it's quick and easy.</p>
+                </div>
+                <div class="input-type">
+                    <div class="halfwidth">
+                        <input type="text" placeholder="First name" name="fname">
+                    </div>
+                    <div class="halfwidth">
+                        <input type="text" placeholder="Sur name" name="sname">
+                    </div>
+                    <div class="fullwidth">
+                        <input type="number" placeholder="Mobile number or email" name="email">
+                    </div>
+                    <div class="fullwidth">
+                        <input type="password" placeholder="password" name="password">
+                    </div>
+                    <label>Date of birth</label>
+                    <div class="dobwidth">
+                        <div class="quadwidth">
+                            <select name="date">
+                                <option value="">choose</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                            </select>
+                        </div>
+                        <div class="quadwidth">
+                            <select name="month">
+                                <option value="">choose</option>
+                                <option value="jan">Jan</option>
+                                <option value="feb">Feb</option>
+                            </select>
+                        </div>
+                        <div class="quadwidth">
+                            <select name="year">
+                                <option value="">choose</option>
+                                <option value="2004">2004</option>
+                                 <option value="2005">2005</option>
+                            </select>
+                        </div>
+                    </div>
+                        <label class="genderlabel">Gender</label>
+                        <div class="dobwidth">
+                            <div class="quadwidth">
+                                <div class="radiobtn">
+                                    <label id="radio-label">Female</label>
+                                    <input type="radio" id="radioinput" name="Gender">   
+                                </div>
+                               
+                            </div>
+                            <div class="quadwidth">
+                                <div class="radiobtn">
+                                    <label id="radio-label">Male</label>
+                                    <input type="radio" id="radioinput" name="Gender">
+                                </div>
+                               
+                            </div>
+                            <div class="quadwidth">
+                                <div class="radiobtn">
+                                    <label id="radio-label">Custom</label>
+                                    <input type="radio" id="radioinput" name="Gender">
+                                </div>
+                               
+                            </div>
+
+                        </div>
+                        <div  class="small1">
+                            <small>People who use our service may have uploaded your contact information to Facebook. Learn more.</small>
+                           <a href="">Learn more.</a> 
+                      
+                        </div>
+                        <div class="small2">
+                            <small>By clicking Sign Up, ou agree to our Terms, Privacy Policy and Cookies Policy. You may receive SMS notification from us and can opt out at any time.</small>
+                        </div>
+                       <div class="btndiv">
+                        <button class="btn">Sign Up</button>
+                       </div>
+                        
+                      
+                        
+                       
+                        <div class="link">
+                            <a href="">Alreay have an account</a>
+                        </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+<script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+crossorigin="anonymous"></script>"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js"></script>
+<script src="sign.js"></script>
+</html>
